@@ -1,3 +1,4 @@
+// Лабораторная работа №1, И-1-23, Рустемов Эдем
 package com.android.mad.assignments;
 
 import android.app.Activity;
